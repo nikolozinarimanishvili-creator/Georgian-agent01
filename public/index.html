@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Georgian Hotel Voice Assistant</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <main class="card">
+      <div class="eyebrow">HOTEL VOICE ASSISTANT</div>
+      <h1>ქართული სასტუმროს ასისტენტი</h1>
+      <p class="intro">Talk with the Georgian-speaking hotel assistant. It can collect a booking request and save it after you confirm the details.</p>
+
+      <div class="status-row"><span id="status-dot" class="dot"></span><span id="status">Ready when you are</span></div>
+      <div class="controls">
+        <button id="start" class="primary">Start conversation</button>
+        <button id="stop" class="secondary" disabled>End conversation</button>
+      </div>
+      <div id="heard" class="heard" hidden></div>
+      <div class="hint" id="hint">Click start, allow microphone access, then speak Georgian. Use headphones to avoid echo.</div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <footer>Booking requests are not confirmed reservations. Hotel staff must confirm availability. Voice is processed by the AI service.</footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
